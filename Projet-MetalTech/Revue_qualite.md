@@ -402,3 +402,37 @@ pdftotext -enc UTF-8 -layout Projet_MetalTech.pdf metaltech-v7.txt
 ## 16. Présentation finale des références — 28/11/2026
 
 Base : commit `6bf198f`. Les références [1] à [19] sont conservées, avec des titres courts et 11 URL officielles distinctes accessibles par liens cliquables. Le PDF est passé de 22 à 21 pages par modification directe de la bibliographie. Contrôle indépendant : rendu des pages 1 à 20 identique pixel par pixel au PDF antérieur ; texte de l'annexe de la page 21 identique avant le titre des références ; contrôle visuel de la page 21 ; 11 destinations externes distinctes ; lien du sommaire et signet des références corrigés vers la page 21. Le bloc LaTeX est mis en cohérence sur les libellés et les liens, mais aucune compilation intégrale du nouveau source n'a été effectuée à ce stade. Le PDF versionné est la copie contrôlée. Aucune modification de fond et aucune validation collective présumée. Vérification NIS2 à la remise inchangée.
+
+
+## 17. Renvois regroupés pour la lisibilité — 28/11/2026
+
+**Base.** Le travail part du commit `91651ba` ; la branche a été contrôlée avant toute modification. Consigne appliquée : le message du groupe du 28/11 sur les renvois. Le texte, les chiffres, les réponses et la bibliographie ne changent pas.
+
+**Renvois regroupés.**
+- Introduction : renvois du tableau des données réunis dans sa note (p. 4, 11, 17–23, 27–28, 32 et 36), pages du SWOT réunies dans sa note.
+- 9.1.1 : les cinq remplacements fournis pour le tableau des goulots, avec une note sous ce tableau. La p. 7 passe dans la note du tableau des flux.
+- 9.1.3 : « indiqué p. 24 » retiré de la figure 2, dont la légende cite déjà la p. 24.
+- 9.2.1 : pages du cas du tableau des risques sous ce tableau ; renvois au cours Réseaux réunis après les trois mesures.
+- 9.2.2 : pages du cas des risques R3 à R6 réunies dans la note du tableau.
+- 9.2.3 : paragraphe fourni ; références du cours réunies sous le tableau des mesures.
+- 9.2.4 : deux diapositives du cours de crise (mesures générales) sous le plan de réponse.
+- 9.2.6 : renvois du tableau « Risques et solutions » réunis dans la légende de la figure 7.
+- Conclusion : les trois renvois à la p. 33 réunis sous le budget.
+
+**Renvois laissés en place.** Échéance de support de l'ERP (p. 33) et priorité P1 [9, §2.1] en 9.2.2 ; sections du PCA et du PAR qui justifient un délai ou une action ; bilan à J+30 ; 9.2.5 en entier ; contradictions du cas ; annexe A ; bibliographie. La version de 21 pages de Saleh reste disponible au commit `91651ba`.
+
+**Mise en page seulement.**
+- « Excel », « OPC-UA » et « Wi-Fi » ne sont plus coupés en fin de ligne.
+- Les lignes « Reprise » et « Communication » du plan de réponse restent ensemble.
+- La figure 4 devient flottante, ce qui évite un blanc en page 10 et garde les notes des tableaux avec leur tableau.
+
+**Compilation.** Le PDF est désormais compilé intégralement depuis le source. La compilation du source `91651ba` donne aussi 21 pages et la même bibliographie que ce PDF.
+
+**Contrôles.**
+- `latexmk` dans un dossier vide : code 0, 0 erreur, 0 référence indéfinie, 0 `Overfull`, 0 `Underfull`.
+- PDF : 21 pages A4, cinq auteurs, 10 énoncés, 7 figures, 19 références citées dans le corps, 11 destinations de liens, bibliographie sur la dernière page.
+- Sommaire et signets inchangés, y compris les numéros de page.
+- Comparaison mot à mot avec la compilation de `91651ba` : seuls les renvois et leur ponctuation changent.
+- Contrôle visuel : les 21 pages ont été inspectées.
+
+**Loi NIS2, revérifiée le 28/11/2026.** L'ANSSI indique toujours « transposition en cours ». Le dossier Vie publique est toujours daté du 18/11/2026. Rien n'est modifié dans le rapport.

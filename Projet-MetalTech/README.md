@@ -9,7 +9,7 @@ Auteurs : Saleh BA-ZIGHIFAN, Abdulrahman BA GUBAIR, Abdulaziz AL-KHULAQI, Mouham
 | Fichier | Rôle |
 |---|---|
 | `Projet_MetalTech.tex` | Source LaTeX complète (un seul fichier, figures en TikZ, aucune image externe) |
-| `Projet_MetalTech.pdf` | PDF de la version finale à valider (V7 retouchée, 28/11/2026), compilé à partir du source final (A4, 22 pages) |
+| `Projet_MetalTech.pdf` | PDF de la version finale à valider (renvois regroupés, 28/11/2026), compilé à partir du source final (A4, 21 pages) |
 | `Revue_qualite.md` | Journal de travail interne : corrections, preuves, hypothèses ouvertes, contrôles réalisés |
 
 Il n'y a pas de dossier `figures/` : les 7 figures de la V7 sont dessinées en TikZ dans le `.tex`.
@@ -80,3 +80,15 @@ Avant l'envoi : revérifier l'état de la transposition NIS2 à la date effectiv
 ## V7 — références allégées (28/11/2026)
 
 Le PDF actuel compte **21 pages**. Les références sont présentées en deux colonnes en fin de page 21, avec les 19 numéros et les 11 liens officiels distincts conservés. Les pages 1 à 20 sont identiques visuellement au PDF du commit `6bf198f` ; le texte de l'annexe en page 21 est également conservé. Le lien du sommaire et le signet des références pointent vers la page 21. Le PDF a été modifié directement, puis contrôlé. Le bloc LaTeX des références a été adapté avec les mêmes libellés et URL ; il n'a pas été recompilé intégralement dans cette intervention, de sorte que la pagination issue d'une future compilation devra être vérifiée. Le PDF versionné est la copie de remise proposée. La version de 22 pages reste accessible au commit `6bf198f`. Aucun envoi à l'enseignant ni fusion de la PR.
+
+## Version finale à valider — renvois regroupés (28/11/2026)
+
+C'est la version actuelle du PDF : **21 pages**, A4, corps en 11 pt. Elle contient les dix réponses dans l'ordre, les 7 figures, les 19 références et les cinq auteurs.
+
+Les renvois aux pages et aux diapositives répétés dans les phrases et les tableaux sont regroupés dans les notes sous les tableaux, les légendes ou la fin des paragraphes. Les renvois nécessaires restent à côté de l'information : données externes, délais PCA/PAR, échéances de support, droit NIS2/RGPD et contradictions du cas. Le texte, les chiffres et la bibliographie ne changent pas.
+
+Le PDF est compilé intégralement depuis le source (0 erreur, 0 référence indéfinie, 0 `Overfull`). Détails et contrôles dans `Revue_qualite.md`, section 17.
+
+La version de 21 pages précédente reste disponible au commit `91651ba`.
+
+Avant l'envoi : revérifier l'état de la transposition NIS2 à la date effective de remise (dernière vérification : 28/11/2026, transposition toujours en cours). La validation collective reste nécessaire.
